@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutStatistiques"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F8FAFC"
@@ -7,24 +8,63 @@
     android:orientation="vertical"
     android:padding="24dp">
 
+    <!-- Titre réutilisable avec TitleStyle (TP07 - Étape 4) -->
     <TextView
         android:id="@+id/txtTitreStatistiques"
+        style="@style/TitleStyle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/card_statistiques"
-        android:textColor="#1E3A5F"
-        android:textSize="24sp"
-        android:textStyle="bold"
+        android:text="@string/statistiques_titre"
         android:gravity="center" />
 
     <TextView
         android:id="@+id/txtDescriptionStatistiques"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="@string/en_cours_developpement"
+        android:layout_marginTop="8dp"
+        android:text="Taux global de présence des stagiaires"
         android:textColor="#64748B"
-        android:textSize="16sp"
+        android:textSize="15sp"
         android:gravity="center" />
+
+    <!-- Custom View de Progression (TP08 - Étape 4) -->
+    <com.example.presencemanager.ProgressionView
+        android:id="@+id/progressionView"
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp"
+        android:layout_gravity="center_horizontal" />
+
+    <!-- Boutons de test +10 % et -10 % (TP08 - Étape 6) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnMoins"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="-10 %"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#EF4444" />
+
+        <Button
+            android:id="@+id/btnPlus"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="+10 %"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#10B981" />
+    </LinearLayout>
 
 </LinearLayout>

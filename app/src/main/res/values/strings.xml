@@ -75,4 +75,9 @@
     <string name="msg_popup_info">Menu contextuel flottant du tableau de bord.</string>
     <string name="btn_cab">Activer CAB</string>
     <string name="btn_popup">Menu Pop-up</string>
+
+    <!-- TP07 / TP08 -->
+    <string name="dashboard_title">Tableau de bord</string>
+    <string name="validate_attendance">Valider l’appel</string>
+    <string name="statistiques_titre">Taux de Présence</string>
 </resources>

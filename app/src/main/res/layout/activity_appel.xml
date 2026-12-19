@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutAppel"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F8FAFC"
@@ -9,12 +11,10 @@
 
     <TextView
         android:id="@+id/txtTitreAppel"
+        style="@style/TitleStyle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/card_appel"
-        android:textColor="#1E3A5F"
-        android:textSize="24sp"
-        android:textStyle="bold"
         android:gravity="center" />
 
     <TextView
@@ -22,9 +22,23 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:layout_marginBottom="32dp"
         android:text="@string/en_cours_developpement"
         android:textColor="#64748B"
         android:textSize="16sp"
         android:gravity="center" />
+
+    <!-- MaterialButton personnalisé (TP07 - Étape 7) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnValider"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="12dp"
+        android:text="@string/validate_attendance"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/red"
+        app:cornerRadius="12dp" />
 
 </LinearLayout>
